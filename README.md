@@ -36,10 +36,8 @@ PetHouse is a responsive, single-page pet adoption website built as a Front End 
 ```
 PetHouse/
 ├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
+├──── style.css
+├──── script.js
 ├── assets/
 │   └── images/
 │       └── placeholder.svg
