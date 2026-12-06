@@ -2,7 +2,7 @@
 
 PetHouse is a responsive, single-page pet adoption website built as a Front End Technologies college project. It uses only HTML5, CSS3 and vanilla JavaScript, with no frameworks and no backend.
 
-**Live demo:** `https://KishoreX1.github.io/PetHouse/`
+**Live demo:** `https://kishorex1.github.io/pethouse-FET-/`
 
 ## Features
 
