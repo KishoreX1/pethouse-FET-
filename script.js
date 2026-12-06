@@ -555,4 +555,4 @@ document.addEventListener("DOMContentLoaded", () => {
   initForm();
   initReveal();
   initParallax();
-});
+}); 
