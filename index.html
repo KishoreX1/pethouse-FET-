@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetHouse | Pet Adoption – Find Your New Best Friend</title>
+  <meta name="description" content="PetHouse helps loving families adopt healthy, happy dogs, cats, rabbits and hamsters.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- SVG icon sprite (Lucide-style, inline) -->
+  <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-paw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M10 9H8M16 13H8M16 17H8"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-twitter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- A. NAVIGATION -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo" aria-label="PetHouse home">
+        <span class="logo__mark"><svg class="icon"><use href="#i-paw"/></svg></span>
+        <span class="logo__text">PetHouse</span>
+      </a>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#home" class="nav__link is-active">Home</a></li>
+        <li><a href="#pets" class="nav__link">Find a Pet</a></li>
+        <li><a href="#about" class="nav__link">About Us</a></li>
+        <li><a href="#how" class="nav__link">How It Works</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li class="nav__cta-mobile"><a href="#adopt" class="btn btn--dark">Adopt a Friend</a></li>
+      </ul>
+
+      <a href="#adopt" class="btn btn--dark nav__cta">Adopt a Friend</a>
+
+      <button class="burger" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- B. HERO -->
+    <section class="hero" id="home">
+      <div class="hero__shapes" aria-hidden="true">
+        <span class="shape shape--1" data-parallax="0.15"></span>
+        <span class="shape shape--2" data-parallax="0.25"></span>
+        <svg class="float-paw float-paw--1"><use href="#i-paw"/></svg>
+        <svg class="float-paw float-paw--2"><use href="#i-paw"/></svg>
+        <svg class="float-paw float-paw--3"><use href="#i-paw"/></svg>
+        <svg class="float-paw float-paw--4"><use href="#i-paw"/></svg>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="eyebrow anim-in" style="--i:0">
+            <svg class="icon"><use href="#i-heart"/></svg> Adopt, don't shop
+          </span>
+          <h1 class="hero__title anim-in" style="--i:1">Your New Best Friend <span class="hero__title-accent">Is Waiting.</span></h1>
+          <p class="hero__text anim-in" style="--i:2">
+            Every pet at PetHouse is health-checked, loved and ready for a family of their own.
+            Browse, meet and apply online in a few friendly steps, and we'll guide you all the way home.
+          </p>
+          <div class="hero__actions anim-in" style="--i:3">
+            <a href="#pets" class="btn btn--dark btn--lg">Meet Our Pets <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <a href="#how" class="btn btn--light btn--lg">How Adoption Works</a>
+          </div>
+          <ul class="hero__stats anim-in" style="--i:4">
+            <li><strong>1,200+</strong><span>Happy adoptions</span></li>
+            <li><strong>100%</strong><span>Vet checked</span></li>
+            <li><strong>4.9</strong><span>Family rating</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__blob" aria-hidden="true"></div>
+          <figure class="hero__img hero__img--dog anim-pop" style="--i:2" data-parallax="0.06">
+            <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=900&q=80" alt="A friendly dog looking at the camera" width="450" height="520" fetchpriority="high">
+          </figure>
+          <figure class="hero__img hero__img--cat anim-pop" style="--i:3" data-parallax="0.1">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=900&q=80" alt="A curious cat with bright eyes" width="400" height="480">
+          </figure>
+
+          <article class="featured-card anim-pop" style="--i:5">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=300&q=80" alt="Buddy the golden retriever" width="64" height="64">
+            <div>
+              <span class="featured-card__label">Featured pet</span>
+              <strong>Buddy</strong>
+              <span class="featured-card__meta">Golden Retriever · 2 yrs</span>
+            </div>
+            <button class="featured-card__btn" type="button" data-open-pet="1" aria-label="Meet Buddy">
+              <svg class="icon"><use href="#i-arrow"/></svg>
+            </button>
+          </article>
+        </div>
+      </div>
+
+      <svg class="wave wave--bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,64 C180,120 360,0 540,40 C720,80 900,120 1080,64 C1260,8 1350,40 1440,72 L1440,120 L0,120 Z"/>
+      </svg>
+    </section>
+
+    <!-- C. WHY CHOOSE PETHOUSE -->
+    <section class="section why" id="about">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="eyebrow eyebrow--soft">Why PetHouse</span>
+          <h2 class="section__title">Why Choose PetHouse?</h2>
+          <p class="section__lead">We're more than a listing site. We're a caring community that matches pets and people for life.</p>
+        </header>
+
+        <div class="features">
+          <article class="feature feature--yellow" data-reveal data-delay="0">
+            <span class="feature__icon"><svg class="icon"><use href="#i-heart"/></svg></span>
+            <h3>Loving Companions</h3>
+            <p>Find pets waiting for a loving home, each one with a story, a personality and a lot of love to give.</p>
+          </article>
+          <article class="feature feature--green" data-reveal data-delay="120">
+            <span class="feature__icon"><svg class="icon"><use href="#i-shield"/></svg></span>
+            <h3>Healthy &amp; Happy</h3>
+            <p>Every pet is vaccinated, health-checked and given proper care and attention before adoption.</p>
+          </article>
+          <article class="feature feature--pink" data-reveal data-delay="240">
+            <span class="feature__icon"><svg class="icon"><use href="#i-home"/></svg></span>
+            <h3>Easy Adoption</h3>
+            <p>A simple, supportive process with a friendly team to answer questions at every step.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. PET CATALOG -->
+    <section class="section catalog" id="pets">
+      <svg class="wave wave--top" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,0 L0,40 C160,100 320,100 480,50 C640,0 800,0 960,50 C1120,100 1280,100 1440,40 L1440,0 Z"/>
+      </svg>
+
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="eyebrow eyebrow--white">Find a Pet</span>
+          <h2 class="section__title">Meet Your New Best Friend</h2>
+          <p class="section__lead">Filter by type, search by name or breed, and find the one that makes your heart skip a beat.</p>
+        </header>
+
+        <div class="catalog__tools" data-reveal>
+          <div class="filters" id="filters" role="group" aria-label="Filter pets by category">
+            <button class="chip is-active" type="button" data-filter="all">All</button>
+            <button class="chip" type="button" data-filter="dog">Dogs</button>
+            <button class="chip" type="button" data-filter="cat">Cats</button>
+            <button class="chip" type="button" data-filter="rabbit">Rabbits</button>
+            <button class="chip" type="button" data-filter="hamster">Hamsters</button>
+          </div>
+
+          <div class="catalog__controls">
+            <label class="search" for="searchInput">
+              <svg class="icon"><use href="#i-search"/></svg>
+              <input type="search" id="searchInput" placeholder="Search by name or breed" autocomplete="off">
+            </label>
+            <label class="select" for="sortSelect">
+              <span class="sr-only">Sort pets</span>
+              <select id="sortSelect">
+                <option value="default">Sort: Featured</option>
+                <option value="name-asc">Name: A to Z</option>
+                <option value="name-desc">Name: Z to A</option>
+                <option value="age-asc">Age: Youngest first</option>
+                <option value="age-desc">Age: Oldest first</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <p class="catalog__count" id="resultCount" aria-live="polite"></p>
+
+        <div class="pet-grid" id="petGrid"></div>
+
+        <div class="empty" id="emptyState" hidden>
+          <span class="empty__icon"><svg class="icon"><use href="#i-paw"/></svg></span>
+          <h3>No furry friends found</h3>
+          <p>We couldn't find a match for your search. Try a different name, breed or category.</p>
+          <button class="btn btn--dark" type="button" id="resetFilters">Show all pets</button>
+        </div>
+      </div>
+
+      <svg class="wave wave--bottom-cream" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,120 L0,60 C160,0 320,0 480,50 C640,100 800,100 960,50 C1120,0 1280,0 1440,60 L1440,120 Z"/>
+      </svg>
+    </section>
+
+    <!-- E. ADOPTION PROCESS -->
+    <section class="section process" id="how">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="eyebrow eyebrow--soft">How It Works</span>
+          <h2 class="section__title">Four Paws, Four Simple Steps</h2>
+          <p class="section__lead">From first hello to forever home, here's how adoption works at PetHouse.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step" data-reveal data-delay="0">
+            <span class="step__num">1</span>
+            <span class="step__icon"><svg class="icon"><use href="#i-compass"/></svg></span>
+            <h3>Discover</h3>
+            <p>Find your perfect companion by browsing pets that match your lifestyle.</p>
+          </li>
+          <li class="step" data-reveal data-delay="120">
+            <span class="step__num">2</span>
+            <span class="step__icon"><svg class="icon"><use href="#i-chat"/></svg></span>
+            <h3>Connect</h3>
+            <p>Learn about your chosen pet's personality, needs and daily routine.</p>
+          </li>
+          <li class="step" data-reveal data-delay="240">
+            <span class="step__num">3</span>
+            <span class="step__icon"><svg class="icon"><use href="#i-file"/></svg></span>
+            <h3>Apply</h3>
+            <p>Complete the short adoption application so we can get to know you.</p>
+          </li>
+          <li class="step" data-reveal data-delay="360">
+            <span class="step__num">4</span>
+            <span class="step__icon"><svg class="icon"><use href="#i-home"/></svg></span>
+            <h3>Welcome Home</h3>
+            <p>Give your new friend a loving home and start your story together.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- F. GALLERY -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="eyebrow eyebrow--soft">Gallery</span>
+          <h2 class="section__title">Little Moments, Big Happiness</h2>
+          <p class="section__lead">A peek at the cuddles, zoomies and sleepy sunbeams that fill our days.</p>
+        </header>
+
+        <div class="gallery__grid">
+          <button class="gallery__item gallery__item--tall" type="button" data-reveal data-full="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1400&q=85" data-caption="Buddy enjoying a sunny afternoon">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=80" alt="Golden retriever resting outdoors" loading="lazy">
+            <span class="gallery__overlay"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+          <button class="gallery__item" type="button" data-reveal data-delay="100" data-full="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=1400&q=85" data-caption="Curiosity is a cat's superpower">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=700&q=80" alt="Cat looking curiously at the camera" loading="lazy">
+            <span class="gallery__overlay"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+          <button class="gallery__item gallery__item--wide" type="button" data-reveal data-delay="200" data-full="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=1400&q=85" data-caption="Smiles that make every day better">
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=900&q=80" alt="Happy brown dog smiling" loading="lazy">
+            <span class="gallery__overlay"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+          <button class="gallery__item" type="button" data-reveal data-delay="0" data-full="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=1400&q=85" data-caption="Soft ears and gentle hearts">
+            <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=700&q=80" alt="Fluffy rabbit sitting in the grass" loading="lazy">
+            <span class="gallery__overlay"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+          <button class="gallery__item gallery__item--tall" type="button" data-reveal data-delay="100" data-full="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=1400&q=85" data-caption="Too cool for school">
+            <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=700&q=80" alt="Cat wearing sunglasses" loading="lazy">
+            <span class="gallery__overlay"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+          <button class="gallery__item" type="button" data-reveal data-delay="200" data-full="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?auto=format&fit=crop&w=1400&q=85" data-caption="Tiny paws, huge personality">
+            <img src="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?auto=format&fit=crop&w=700&q=80" alt="Small hamster holding food" loading="lazy">
+            <span class="gallery__overlay"><svg class="icon"><use href="#i-search"/></svg></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. ADOPTION APPLICATION -->
+    <section class="section adopt" id="adopt">
+      <div class="container adopt__inner">
+        <div class="adopt__intro" data-reveal>
+          <span class="eyebrow eyebrow--soft">Apply</span>
+          <h2 class="section__title">Start Your Adoption Application</h2>
+          <p class="section__lead">Tell us a little about yourself and your home. It only takes a couple of minutes, and our team will be in touch soon.</p>
+          <ul class="adopt__points">
+            <li><svg class="icon"><use href="#i-check"/></svg> No fees to apply</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> Friendly reply within 48 hours</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> Your details stay in your browser</li>
+          </ul>
+        </div>
+
+        <form class="form" id="adoptForm" novalidate data-reveal data-delay="150">
+          <div class="field">
+            <label for="fullName">Full name</label>
+            <input type="text" id="fullName" name="fullName" placeholder="e.g. Aarav Sharma" autocomplete="name">
+            <p class="error" data-error-for="fullName" role="alert"></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+              <p class="error" data-error-for="email" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel">
+              <p class="error" data-error-for="phone" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="petSelect">Selected pet</label>
+              <select id="petSelect" name="petSelect">
+                <option value="">Choose a pet</option>
+              </select>
+              <p class="error" data-error-for="petSelect" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="living">Living situation</label>
+              <select id="living" name="living">
+                <option value="">Select one</option>
+                <option>House with a garden</option>
+                <option>House without a garden</option>
+                <option>Apartment</option>
+                <option>Shared accommodation</option>
+              </select>
+              <p class="error" data-error-for="living" role="alert"></p>
+            </div>
+          </div>
+
+          <fieldset class="field">
+            <legend>Have you owned a pet before?</legend>
+            <div class="radios">
+              <label class="radio"><input type="radio" name="experience" value="Yes"><span>Yes, I have</span></label>
+              <label class="radio"><input type="radio" name="experience" value="No"><span>No, this is my first</span></label>
+            </div>
+            <p class="error" data-error-for="experience" role="alert"></p>
+          </fieldset>
+
+          <div class="field">
+            <label for="reason">Why do you want to adopt?</label>
+            <textarea id="reason" name="reason" rows="4" placeholder="Tell us about your home and what you're looking for..."></textarea>
+            <p class="error" data-error-for="reason" role="alert"></p>
+          </div>
+
+          <button type="submit" class="btn btn--dark btn--lg btn--block">Submit Application <svg class="icon"><use href="#i-arrow"/></svg></button>
+        </form>
+      </div>
+    </section>
+
+    <!-- H. TESTIMONIALS -->
+    <section class="section testimonials">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <span class="eyebrow eyebrow--soft">Testimonials</span>
+          <h2 class="section__title">Happy Homes, Happier Tails</h2>
+          <p class="section__lead">Real stories from families who found their perfect match.</p>
+        </header>
+
+        <div class="quotes">
+          <article class="quote" data-reveal data-delay="0">
+            <div class="stars" aria-label="5 out of 5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+            <p>"Buddy walked in like he'd always lived here. The team made everything so easy, and our home feels complete now."</p>
+            <footer>
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Portrait of Priya" width="52" height="52" loading="lazy">
+              <div><strong>Priya M.</strong><span>Adopted Buddy, Golden Retriever</span></div>
+            </footer>
+          </article>
+
+          <article class="quote" data-reveal data-delay="120">
+            <div class="stars" aria-label="5 out of 5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+            <p>"I was nervous as a first-time owner, but they answered every question. Luna is now the queen of our apartment."</p>
+            <footer>
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Portrait of Rohan" width="52" height="52" loading="lazy">
+              <div><strong>Rohan K.</strong><span>Adopted Luna, Siamese Cat</span></div>
+            </footer>
+          </article>
+
+          <article class="quote" data-reveal data-delay="240">
+            <div class="stars" aria-label="5 out of 5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+            <p>"From the application to the first cuddle, it all felt personal. Our kids adore Clover, and she adores carrots."</p>
+            <footer>
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80" alt="Portrait of Meera" width="52" height="52" loading="lazy">
+              <div><strong>Meera S.</strong><span>Adopted Clover, Holland Lop Rabbit</span></div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. FINAL CTA -->
+    <section class="cta">
+      <div class="container cta__inner" data-reveal>
+        <svg class="float-paw float-paw--cta1" aria-hidden="true"><use href="#i-paw"/></svg>
+        <svg class="float-paw float-paw--cta2" aria-hidden="true"><use href="#i-paw"/></svg>
+        <h2>Your Best Friend Is Just One Click Away.</h2>
+        <p>Hundreds of wagging tails and purring hearts are ready to meet you.</p>
+        <a href="#pets" class="btn btn--dark btn--lg">Find Your Companion <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- J. FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="logo logo--light" aria-label="PetHouse home">
+          <span class="logo__mark"><svg class="icon"><use href="#i-paw"/></svg></span>
+          <span class="logo__text">PetHouse</span>
+        </a>
+        <p>Connecting loving families with healthy, happy pets since 2020. Every adoption writes a new happy ending.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg class="icon"><use href="#i-instagram"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg class="icon"><use href="#i-facebook"/></svg></a>
+          <a href="#" aria-label="Twitter"><svg class="icon"><use href="#i-twitter"/></svg></a>
+        </div>
+      </div>
+
+      <nav class="footer__col" aria-label="Footer navigation">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#pets">Find a Pet</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#adopt">Apply to Adopt</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h3>Contact</h3>
+        <ul>
+          <li><svg class="icon"><use href="#i-pin"/></svg> 24 Meadow Lane, Coimbatore, India</li>
+          <li><svg class="icon"><use href="#i-phone"/></svg> +91 98765 43210</li>
+          <li><svg class="icon"><use href="#i-mail"/></svg> hello@pethouse.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; <span id="year">2026</span> PetHouse. A college project built with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- PET DETAILS MODAL -->
+  <div class="modal" id="petModal" role="dialog" aria-modal="true" aria-labelledby="modalPetName" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel">
+      <button class="modal__close" type="button" data-close aria-label="Close dialog"><svg class="icon"><use href="#i-x"/></svg></button>
+      <div class="modal__body" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- CONFIRMATION MODAL -->
+  <div class="modal" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel modal__panel--small">
+      <button class="modal__close" type="button" data-close aria-label="Close dialog"><svg class="icon"><use href="#i-x"/></svg></button>
+      <div class="confirm">
+        <span class="confirm__badge"><svg class="icon"><use href="#i-check"/></svg></span>
+        <h2 id="confirmTitle">Application Received!</h2>
+        <p>Thank you, <strong id="confirmName">friend</strong>. Your application to adopt <strong id="confirmPetName">your new friend</strong> has been received. Our team will contact you within 48 hours.</p>
+        <button class="btn btn--dark" type="button" data-close>Back to PetHouse</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALLERY LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+    <button class="lightbox__close" type="button" data-close aria-label="Close preview"><svg class="icon"><use href="#i-x"/></svg></button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+</body>
+</html>
